@@ -1,29 +1,24 @@
 # UserDashboard
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
+A compact React dashboard UI built with Vite and Tailwind CSS.
 
-**UserDashboard** — A creative React/Vite project with smooth animations and interactive UI.
+## Live Demo
 
-## 🚀 Live Demo
+https://mrchandrayee.github.io/userdashboard/
 
-👉 **[https://mrchandrayee.github.io/userdashboard/](https://mrchandrayee.github.io/userdashboard/)**
-
-## 🛠️ Run Locally
+## Development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## 🏷️ Topics
+## Production build
 
-`javascript` `frontend` `web-design` `dashboard` `ui-design`
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-## 👨‍💻 Author
-
-**mrchandrayee** · [GitHub](https://github.com/mrchandrayee) · [Profile](https://github.com/mrchandrayee/mrchandrayee)
-
-## 📄 License
-
-[MIT License](./LICENSE)
+GitHub Pages deployment is handled by [Deploy UserDashboard to GitHub Pages](.github/workflows/deploy.yml). The Vite production base path is configured for the `/userdashboard/` project site.
